@@ -4,7 +4,11 @@
 I build software that turns real-world data into decisions, with a strong interest in applying AI and automation to mineral exploration, geoscience, and critical-minerals technology.
 
 ## Background
-- **Education:** BAS in Software Development (AI concentration), Bellevue College (GPA 3.8)
+- **Education:**
+- **Massachusetts Institute of Technology (MIT)** — Master's Program, Mechatronics, Robotics, and Automation Engineering | Sep 2024 – Jun 2027 (In Progress)
+- **Bellevue College** — BAS in Software Development, Artificial Intelligence Concentration | GPA: 3.8
+
+
 - **Location:** Jersey City, NJ
 - **Languages:** English · French · Swahili · Lingala
 
