@@ -20,19 +20,5 @@ I build software that turns real-world data into decisions, with a strong intere
 - Critical Minerals & Geoscience Technology
 - Robotics, Automation & Data Engineering
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## Featured Project
+- [pdf2clean](https://github.com/marcitond/pdf2clean) — Fast, zero-API-key Python CLI & library that converts PDFs into clean Markdown, JSON, and CSV tables.
