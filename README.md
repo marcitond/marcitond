@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Marc Itond
 
-<!--
-**marcitond/marcitond** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software developer focused on AI, machine learning, and data systems.**
+I build software that turns real-world data into decisions, with a strong interest in applying AI and automation to mineral exploration, geoscience, and critical-minerals technology.
 
-Here are some ideas to get you started:
+## Background
+- **Education:** BAS in Software Development (AI concentration), Bellevue College (GPA 3.75)
+- **Location:** Jersey City, NJ
+- **Languages:** English · French · Swahili · Lingala
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+| Area | Technologies |
+|---|---|
+| Languages | Python, C++, Java, SQL |
+| AI & Data | Machine Learning, Data Analysis, Data Pipelines |
+| Systems & Cloud | Cloud Platforms, Robotics, REST APIs, Git |
+
+## Focus Areas
+- Applied AI & Machine Learning
+- Critical Minerals & Geoscience Technology
+- Robotics, Automation & Data Engineering
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
