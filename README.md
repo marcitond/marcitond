@@ -4,7 +4,7 @@
 I build software that turns real-world data into decisions, with a strong interest in applying AI and automation to mineral exploration, geoscience, and critical-minerals technology.
 
 ## Background
-- **Education:** BAS in Software Development (AI concentration), Bellevue College (GPA 3.75)
+- **Education:** BAS in Software Development (AI concentration), Bellevue College (GPA 3.8)
 - **Location:** Jersey City, NJ
 - **Languages:** English · French · Swahili · Lingala
 
